@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="514" viewBox="0 0 1200 514" role="img" aria-labelledby="title desc">
+<title id="title">Niti Vahan Stage 1 simulation overview</title><desc id="desc">A simulated camera supplies lane, sign and marker observations. A task state selects an action and commands steering and speed in a simulated Ackermann vehicle.</desc>
+<rect width="1200" height="514" fill="#FFFFFF"/>
+<text x="58" y="63" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#203447" text-anchor="start">Niti Vahan · Stage 1 simulation</text>
+<text x="58" y="100" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#3F566A" text-anchor="start">Team 2984 · camera observations and control intent</text>
+<rect x="58" y="172" width="211" height="104" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="163.5" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Simulated camera</text>
+<text x="163.5" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Scene image</text>
+<rect x="349" y="172" width="211" height="104" rx="10" fill="#EDF6FB" stroke="#8AA2B3" stroke-width="2"/>
+<text x="454.5" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Perception</text>
+<text x="454.5" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Lanes · signs · markers</text>
+<rect x="640" y="172" width="211" height="104" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="745.5" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Task state</text>
+<text x="745.5" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Select the next behavior</text>
+<rect x="931" y="172" width="211" height="104" rx="10" fill="#EDF6F1" stroke="#8AA2B3" stroke-width="2"/>
+<text x="1036.5" y="221.0" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="middle">Vehicle control</text>
+<text x="1036.5" y="247.0" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="middle">Steering and speed</text>
+<polyline points="269,224 349,224" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="349,224 337.0,229.5 337.0,218.5" fill="#3F566A"/>
+<polyline points="560,224 640,224" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="640,224 628.0,229.5 628.0,218.5" fill="#3F566A"/>
+<polyline points="851,224 931,224" fill="none" stroke="#3F566A" stroke-width="3" stroke-linejoin="miter"/>
+<polygon points="931,224 919.0,229.5 919.0,218.5" fill="#3F566A"/>
+<text x="58" y="343" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#203447" text-anchor="start">What the observations can support</text>
+<text x="58" y="397" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="start">Lane cues</text>
+<text x="58" y="430" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="start">Estimate a steering reference</text>
+<text x="449" y="397" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="start">Sign cues</text>
+<text x="449" y="430" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="start">Inform a speed or state change</text>
+<text x="861" y="397" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#203447" text-anchor="start">Marker cues</text>
+<text x="861" y="430" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#3F566A" text-anchor="start">Support relative alignment</text>
+<text x="58" y="483" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#3F566A" text-anchor="start">Conceptual control overview · Original case-study diagram</text>
+</svg>

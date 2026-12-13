@@ -2,36 +2,38 @@
 
 **Team 2984 · e-Yantra Robotics Competition 2026–27 · IIT Bombay**
 
-A project record for our Stage 1 simulation work on an Ackermann-steered delivery vehicle. The competition setup brought together lane perception, traffic-sign interpretation and controlled navigation in a virtual city.
+A public case study of lane perception, traffic-sign handling and controlled navigation for an Ackermann-steered delivery vehicle in simulation.
+
+![Original flow from a simulated camera through lane, sign and marker perception to task state and steering or speed commands](docs/figures/stage-1-workflow.svg)
 
 | Project detail | Record |
 | --- | --- |
 | Entrant | Team 2984 |
 | Project contributor | Deven Gaikwad, DES Pune University |
-| Scope | Stage 1 simulation, with Python/OpenCV and CoppeliaSim |
-| Outcome | Stage 1 participation. Team 2984 was not shortlisted for Stage 2. |
-| Repository | Original case documentation and references |
+| Environment | Stage 1 simulation using Python, OpenCV and CoppeliaSim |
+| Outcome | The team’s participation concluded at Stage 1. |
+| Repository scope | Original technical documentation and illustrations |
 
-## What the team worked on
+## Perception and control
 
-- **Lane following.** Turn image inputs into a steering reference for an Ackermann vehicle in simulation.
-- **Traffic and speed handling.** Read visible traffic instructions and handle transitions in motion or speed behavior.
-- **Marker-guided maneuvers.** Use a visual reference and a staged approach for alignment and parking in simulation.
+The simulated vehicle used different visual cues for different decisions. The control overview shows how an observation can inform a stage-specific action.
 
-```mermaid
-flowchart LR
-  A["Camera view"] --> B["Lane, sign and marker observations"]
-  B --> C["Stage-specific navigation state"]
-  C --> D["Steering and speed"]
-  D --> E["CoppeliaSim vehicle"]
-```
+| Observation | Engineering role |
+| --- | --- |
+| Lane position | Establish a steering reference while following a simulated road. |
+| Traffic instruction | Inform a change in behavior or speed. |
+| Marker position | Provide a relative cue for alignment during a maneuver. |
 
-The diagram summarizes the engineering workflow. [Read the technical case study](docs/case-study.md) for the task boundaries, verification status and organizer references.
+## Approach, heading adjustment and alignment
 
-## Organizer references
+[![Schematic top-down car poses illustrating approach, heading adjustment and final alignment with a reference bay](docs/figures/marker-alignment.svg)](docs/figures/marker-alignment.svg)
 
+The blue path is a conceptual illustration. It explains the relationship between the approach, a heading adjustment and a final pose. The drawing uses schematic positions and dimensions. [Technical case study](docs/case-study.md)
+
+## Project and organizer references
+
+- [Portfolio case study](https://deven-gaikwad.vercel.app/work/nitivahan)
 - [Official e-Yantra themes](https://portal.e-yantra.org/themes)
 - [Official competition rules](https://portal.e-yantra.org/rules)
-- [Portfolio case study](https://deven-gaikwad.vercel.app/work/nitivahan)
 
-Challenge and simulator materials belong to their respective rights holders. This project record contains original explanatory documentation and points to the organizer for official task materials.
+This repository contains Team 2984’s public documentation. Challenge and simulator materials belong to their respective rights holders.

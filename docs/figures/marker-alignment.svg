@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative marker-guided approach and alignment</title><desc id="desc">A conceptual top-down illustration shows an approaching car, a heading adjustment, and a car aligned to a reference bay. It is a generic illustration with no run data.</desc>
+<rect width="1200" height="550" fill="#FFFFFF"/>
+<text x="54" y="65" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="700" fill="#203447" text-anchor="start">Approach, adjust, align</text>
+<text x="54" y="101" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#3F566A" text-anchor="start">Conceptual top-down illustration</text>
+<rect x="63" y="148" width="1074" height="296" rx="12" fill="#F3F7FA" stroke="#9BB1BF" stroke-width="2"/>
+<path d="M86 350 H1115 M86 422 H1115" fill="none" stroke="#BCCBD4" stroke-width="3"/>
+<path d="M100 386 H535" stroke="#9BB1BF" stroke-width="2.5" stroke-dasharray="14 11"/>
+<rect x="869" y="203" width="194" height="120" rx="5" fill="#E1F0E7" stroke="#357355" stroke-width="3"/>
+<path d="M173 385 H478 Q618 385 694 327 T966 262" fill="none" stroke="#316E95" stroke-width="4" stroke-dasharray="11 7"/>
+<path d="M995 263l-12-7v14z" fill="#316E95"/>
+<g transform="translate(219 385) rotate(0)">
+<rect x="-37" y="-18" width="74" height="36" rx="6" fill="#315E78" stroke="#173548" stroke-width="2"/>
+<path d="M23 -11h9v22h-9" fill="#9FCDDF"/>
+<path d="M-23 -21h20m-20 42h20M13 -21h20M13 21h20" stroke="#173548" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(632 352) rotate(-16)">
+<rect x="-37" y="-18" width="74" height="36" rx="6" fill="#315E78" stroke="#173548" stroke-width="2"/>
+<path d="M23 -11h9v22h-9" fill="#9FCDDF"/>
+<path d="M-23 -21h20m-20 42h20M13 -21h20M13 21h20" stroke="#173548" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g transform="translate(962 262) rotate(0)">
+<rect x="-37" y="-18" width="74" height="36" rx="6" fill="#315E78" stroke="#173548" stroke-width="2"/>
+<path d="M23 -11h9v22h-9" fill="#9FCDDF"/>
+<path d="M-23 -21h20m-20 42h20M13 -21h20M13 21h20" stroke="#173548" stroke-width="4" stroke-linecap="round"/>
+</g>
+<text x="143" y="326" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#203447" text-anchor="start">Approach</text>
+<text x="531" y="288" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#203447" text-anchor="start">Heading adjustment</text>
+<text x="907" y="190" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#203447" text-anchor="start">Reference bay</text>
+<text x="891" y="350" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#203447" text-anchor="start">Aligned pose</text>
+<rect x="1077" y="246" width="24" height="27" fill="white" stroke="#1B2D3C" stroke-width="2"/>
+<path d="M1081 250h7v8h-7zm8 8h8v11h-8z" fill="#1B2D3C"/>
+<text x="54" y="510" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#3F566A" text-anchor="start">Illustrative geometry · Positions and path are schematic</text>
+</svg>
